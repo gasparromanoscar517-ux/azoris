@@ -1,0 +1,106 @@
+---
+const kits = [
+  { href: '/kits/kit-01-iluminacion-inteligente', label: 'Kit 01 — Iluminación' },
+  { href: '/kits/kit-02-seguridad-basica',        label: 'Kit 02 — Seguridad'   },
+  { href: '/kits/kit-03-ahorro-energetico',       label: 'Kit 03 — Ahorro'      },
+];
+const guias = [
+  { href: '/guias',                                      label: 'Todas las guías'      },
+  { href: '/guias/bombillas-inteligentes-e27',           label: 'Bombillas E27'        },
+  { href: '/guias/camaras-sin-cables-bateria',           label: 'Cámaras sin cables'   },
+  { href: '/guias/alexa-vs-google-home-apple-home',      label: 'Alexa vs Google'      },
+  { href: '/guias/enchufes-inteligentes-ahorro',         label: 'Enchufes y ahorro'    },
+];
+const legal = [
+  { href: '/aviso-legal',              label: 'Aviso legal'    },
+  { href: '/politica-de-privacidad',   label: 'Privacidad'     },
+  { href: '/terminos-de-uso',          label: 'Términos de uso'},
+  { href: 'mailto:hola@azoris.eu',     label: 'hola@azoris.eu' },
+];
+---
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">Azo<span>ris</span></div>
+        <p class="footer-tagline">Tu hogar inteligente para inquilinos. Sin obras, sin perder la fianza.</p>
+        <div class="footer-socials">
+          <a href="https://pinterest.com" class="footer-social" aria-label="Pinterest" rel="noopener noreferrer nofollow" target="_blank">P</a>
+          <a href="https://instagram.com" class="footer-social" aria-label="Instagram" rel="noopener noreferrer nofollow" target="_blank">IG</a>
+          <a href="https://tiktok.com"    class="footer-social" aria-label="TikTok"    rel="noopener noreferrer nofollow" target="_blank">TK</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Kits</div>
+        <ul class="footer-links">
+          {kits.map(l => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contenido</div>
+        <ul class="footer-links">
+          {guias.map(l => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Legal</div>
+        <ul class="footer-links">
+          {legal.map(l => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">© 2026 Azoris · azoris.eu · Todos los derechos reservados</div>
+      <div class="footer-affiliate">
+        Azoris participa en el Programa de Afiliados de Amazon EU.
+        Si compras a través de nuestros enlaces podemos recibir una comisión sin coste adicional para ti.
+        Esto no influye en nuestras valoraciones.
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style is:global>
+footer {
+  background: var(--bg2); border-top: 1px solid var(--border2); padding: 4rem 2rem 2rem;
+}
+.footer-top {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem; margin-bottom: 3rem;
+}
+.footer-logo { font-size: 1.3rem; font-weight: 900; letter-spacing: -.035em; margin-bottom: .6rem; }
+.footer-logo span { color: var(--acc); }
+.footer-tagline { font-size: .82rem; color: var(--muted); line-height: 1.65; max-width: 220px; margin-bottom: 1rem; }
+.footer-socials { display: flex; gap: .6rem; }
+.footer-social {
+  width: 32px; height: 32px; border-radius: 8px; background: var(--surface);
+  border: 1px solid var(--border2); display: flex; align-items: center; justify-content: center;
+  font-size: .8rem; color: var(--muted); transition: all .25s;
+}
+.footer-social:hover { border-color: var(--border); color: var(--txt); background: var(--surface2); }
+.footer-col-title {
+  font-size: .72rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .1em; color: var(--muted2); margin-bottom: 1rem;
+}
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: .5rem; }
+.footer-links a { font-size: .82rem; color: var(--muted); transition: color .2s; }
+.footer-links a:hover { color: var(--acc); }
+.footer-bottom {
+  border-top: 1px solid var(--border2); padding-top: 1.5rem;
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 2rem; flex-wrap: wrap;
+}
+.footer-legal    { font-size: .72rem; color: var(--muted2); }
+.footer-affiliate { font-size: .68rem; color: var(--muted2); max-width: 460px; line-height: 1.6; }
+
+@media(max-width:1024px) {
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .footer-top > div:first-child { grid-column: 1 / -1; }
+}
+@media(max-width:768px) {
+  footer { padding: 3rem 1.25rem 1.5rem; }
+  .footer-top { grid-template-columns: 1fr; gap: 1.75rem; }
+  .footer-top > div:first-child { grid-column: 1; }
+  .footer-bottom { flex-direction: column; gap: 1rem; }
+}
+</style>

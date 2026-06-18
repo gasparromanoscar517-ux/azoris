@@ -1,0 +1,110 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import '../../styles/global.css';
+---
+<Layout
+  title="Alexa vs Google Home vs Apple Home: cuál elegir si vives de alquiler | Azoris"
+  description="Comparativa honesta de los tres ecosistemas para inquilinos. Cuál te da más libertad al mudarte, cuál es más barato y cuál funciona mejor con los dispositivos del Kit Azoris."
+>
+  <Nav />
+  <div class="page-hero">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/guias">Guías</a><span>/</span><span>Alexa vs Google vs Apple</span></div>
+      <div class="badge">12 min de lectura · Ecosistemas</div>
+      <h1 style="font-size:clamp(1.8rem,4vw,3rem);font-weight:900;letter-spacing:-.05em;margin:1rem 0;line-height:1.15">
+        Alexa vs Google Home vs Apple Home:<br>cuál te <span style="color:var(--acc)">atrapa menos</span> al mudarte
+      </h1>
+      <p style="font-size:1rem;color:var(--muted);max-width:580px;line-height:1.8">
+        Para un inquilino, el ecosistema ideal no es el más potente sino el que te da más libertad cuando cambias de piso, de ciudad o de proveedor.
+      </p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="guide-layout">
+        <article class="guide-article">
+          <div class="guide-toc">
+            <div class="toc-title">En esta guía</div>
+            <ul class="toc-links">
+              <li><a href="#resumen">Resumen rápido</a></li>
+              <li><a href="#alexa">Amazon Alexa</a></li>
+              <li><a href="#google">Google Home</a></li>
+              <li><a href="#apple">Apple Home</a></li>
+              <li><a href="#matter">Matter: el fin del problema</a></li>
+              <li><a href="#recomendacion">Recomendación para inquilinos</a></li>
+            </ul>
+          </div>
+
+          <h2 id="resumen">Resumen rápido</h2>
+          <div class="guide-table-wrap">
+            <table class="guide-table">
+              <thead><tr><th></th><th>Alexa</th><th>Google Home</th><th>Apple Home</th></tr></thead>
+              <tbody>
+                <tr><td>Dispositivos económicos</td><td>✅ Muchos</td><td>✅ Muchos</td><td>⚠️ Menos</td></tr>
+                <tr><td>Libertad al mudarte</td><td>✅ Alta</td><td>✅ Alta</td><td>⚠️ Media</td></tr>
+                <tr><td>Sin iPhone necesario</td><td>✅</td><td>✅</td><td>❌ Requiere iPhone/iPad</td></tr>
+                <tr><td>Privacidad</td><td>⚠️ Media</td><td>⚠️ Media</td><td>✅ Alta</td></tr>
+                <tr><td>Compatibilidad con Matter</td><td>✅</td><td>✅</td><td>✅</td></tr>
+                <tr><td>Precio altavoces de entrada</td><td>~25€ (Echo Dot)</td><td>~30€ (Nest Mini)</td><td>~99€ (HomePod Mini)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="alexa">Amazon Alexa — el ecosistema del volumen</h2>
+          <p>Alexa es el ecosistema con más dispositivos compatibles del mercado. Cualquier marca medianamente seria tiene integración con Alexa. Los altavoces Echo son baratos (~25–50€) y la app es intuitiva.</p>
+          <p><strong>Para inquilinos:</strong> es una buena opción si quieres empezar barato. El Echo Dot es el punto de entrada más económico del mercado. El inconveniente: Amazon recopila mucho dato de uso.</p>
+          <p><strong>Al mudarte:</strong> sin problema. Tus dispositivos, rutinas y configuración están en la nube de Amazon. Conectas el Echo en el nuevo piso y todo sigue funcionando.</p>
+
+          <h2 id="google">Google Home — el más intuitivo para Android</h2>
+          <p>Si tienes un móvil Android, Google Home es la integración más fluida. La app es excelente, las rutinas son potentes y el reconocimiento de voz de Google es el mejor del mercado.</p>
+          <p><strong>Para inquilinos:</strong> igual de libre que Alexa. Muchos dispositivos compatibles, precios competitivos. El Nest Mini (~30€) es el altavoz de entrada.</p>
+          <p><strong>Al mudarte:</strong> sin problema. Todo en la nube de Google.</p>
+
+          <h2 id="apple">Apple Home — el más privado, el más cerrado</h2>
+          <p>Apple Home (HomeKit) es el ecosistema más privado: el procesamiento ocurre en tu dispositivo, no en servidores de Apple. Pero tiene dos restricciones importantes para inquilinos:</p>
+          <ul class="guide-ul">
+            <li><strong>Requieres iPhone o iPad</strong> para la configuración. Sin dispositivo Apple, no puedes configurar nada.</li>
+            <li><strong>Menos dispositivos compatibles</strong> que Alexa o Google. Los que son compatibles suelen ser más caros.</li>
+            <li><strong>El HomePod Mini cuesta ~99€</strong>. El triple que un Echo Dot.</li>
+          </ul>
+          <p>Si tienes iPhone y te importa la privacidad, es una opción excelente. Si no tienes iPhone, olvídalo.</p>
+
+          <h2 id="matter">Matter: el estándar que lo cambia todo</h2>
+          <p>Matter es el nuevo protocolo creado conjuntamente por Amazon, Google, Apple y el Thread Group precisamente para acabar con los problemas de compatibilidad. Un dispositivo con Matter funciona simultáneamente con los tres ecosistemas sin configuración adicional.</p>
+          <div class="guide-callout">
+            <div class="callout-icon">✨</div>
+            <div><strong>La clave para inquilinos:</strong> Si compras dispositivos con Matter, no estás atado a ningún ecosistema. Hoy usas Alexa, mañana cambias a Google Home, y los dispositivos siguen funcionando sin reconfigurar nada. Es la libertad total.</div>
+          </div>
+          <p>Todos los dispositivos que recomendamos en los kits Azoris son compatibles con Matter cuando está disponible, o al menos con Alexa y Google Home simultáneamente.</p>
+
+          <h2 id="recomendacion">Recomendación para inquilinos</h2>
+          <p>Nuestra recomendación según tu situación:</p>
+          <ul class="guide-ul">
+            <li><strong>Tienes Android y quieres empezar barato</strong> → Google Home + dispositivos Wi-Fi/Matter</li>
+            <li><strong>Tienes iPhone</strong> → Busca dispositivos Matter. Funcionan con los tres a la vez.</li>
+            <li><strong>No tienes preferencia</strong> → Alexa, por el ecosistema más amplio y los altavoces más baratos</li>
+            <li><strong>Quieres la máxima libertad</strong> → Matter en todos los dispositivos. Compatible con todo.</li>
+          </ul>
+          <p>Lo que nunca deberías hacer: comprar dispositivos de un ecosistema propietario cerrado (como Philips Hue con hub propio) si vives de alquiler y te mudas cada pocos años. La portabilidad y la compatibilidad universal deben ser tu prioridad.</p>
+          <div class="affiliate-notice" style="margin-top:2rem"><strong>Aviso de afiliado:</strong> Los enlaces a Amazon son de afiliado. Comisión sin coste para ti.</div>
+        </article>
+        <aside class="guide-aside">
+          <div class="aside-kit">
+            <div class="aside-kit-label">Kits compatibles con todo</div>
+            <h3 class="aside-kit-title">Los 3 kits Azoris</h3>
+            <p class="aside-kit-desc">Todos los kits funcionan con Alexa, Google Home y Apple Home (Matter). Cambia de ecosistema cuando quieras.</p>
+            <a href="/#kits" class="btn-primary" style="display:block;text-align:center;margin-top:1rem">Ver los kits →</a>
+          </div>
+          <div class="aside-guides" style="margin-top:1.5rem">
+            <div class="aside-guides-title">Más guías</div>
+            <a href="/guias/bombillas-inteligentes-e27" class="aside-guide-link">Bombillas E27 inteligentes →</a>
+            <a href="/guias/enchufes-inteligentes-ahorro" class="aside-guide-link">Enchufes y ahorro →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</Layout>

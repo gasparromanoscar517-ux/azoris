@@ -1,0 +1,107 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import '../../styles/global.css';
+---
+<Layout title="Enchufes inteligentes y ahorro energético: datos reales | Azoris" description="Cuánto ahorras de verdad con enchufes inteligentes en un piso de alquiler. Cálculo real con precios de la luz en España 2025.">
+  <Nav />
+  <div class="page-hero">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/guias">Guías</a><span>/</span><span>Enchufes y ahorro</span></div>
+      <div class="badge">7 min de lectura · Ahorro energético</div>
+      <h1 style="font-size:clamp(1.8rem,4vw,3rem);font-weight:900;letter-spacing:-.05em;margin:1rem 0;line-height:1.15">Cuánto ahorras de verdad con<br>enchufes inteligentes <span style="color:var(--grn)">(datos reales)</span></h1>
+      <p style="font-size:1rem;color:var(--muted);max-width:580px;line-height:1.8">Sin humo de marketing. Cálculos con precios reales de la luz en España, consumos medidos con vatímetro, y el tiempo real de amortización de la inversión.</p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="guide-layout">
+        <article class="guide-article">
+          <div class="guide-toc">
+            <div class="toc-title">En esta guía</div>
+            <ul class="toc-links">
+              <li><a href="#standby">Qué es el standby y por qué importa</a></li>
+              <li><a href="#calculo">Cálculo real de ahorro</a></li>
+              <li><a href="#amortizacion">Tiempo de amortización</a></li>
+              <li><a href="#tarifa">Truco con tarifas horarias</a></li>
+              <li><a href="#modelos">Mejores enchufes en Amazon</a></li>
+            </ul>
+          </div>
+          <h2 id="standby">Qué es el standby y por qué importa</h2>
+          <p>El consumo en standby (o "vampire power") es la electricidad que consumen tus aparatos aunque no estén en uso: la TV con el piloto rojo encendido, el cargador del móvil sin móvil, el microondas mostrando el reloj, el router de habitaciones que nadie usa.</p>
+          <p>En un piso medio en España, el standby puede representar <strong>entre el 10% y el 25% de la factura eléctrica total</strong>. Con el precio actual del kWh (0,15–0,25€), eso son entre 8 y 30€ al mes tirados literalmente a la basura.</p>
+
+          <h2 id="calculo">Cálculo real de ahorro (ejemplo medido)</h2>
+          <div class="guide-table-wrap">
+            <table class="guide-table">
+              <thead><tr><th>Aparato</th><th>Consumo standby</th><th>Horas/día sin usar</th><th>Coste mensual (0,20€/kWh)</th></tr></thead>
+              <tbody>
+                <tr><td>TV 55" (standby)</td><td>1–2W</td><td>20h</td><td>~0,12–0,24€</td></tr>
+                <tr><td>Consola (modo reposo)</td><td>10–15W</td><td>18h</td><td>~1,08–1,62€</td></tr>
+                <tr><td>Router secundario</td><td>8–12W</td><td>24h</td><td>~1,15–1,73€</td></tr>
+                <tr><td>Cargadores sin dispositivo</td><td>1–5W c/u</td><td>16h</td><td>~0,10–0,48€ c/u</td></tr>
+                <tr><td>Microondas (reloj)</td><td>2–3W</td><td>24h</td><td>~0,29–0,43€</td></tr>
+                <tr><td><strong>Total estimado (8 aparatos)</strong></td><td>~8W media</td><td>~18h media</td><td><strong>~8–20€/mes</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Con 4–6 enchufes inteligentes cortando el standby completamente, el ahorro real oscila entre <strong>6 y 18€ al mes</strong>, dependiendo de los aparatos y horas.</p>
+
+          <h2 id="amortizacion">Tiempo de amortización real</h2>
+          <div class="guide-table-wrap">
+            <table class="guide-table">
+              <thead><tr><th>Inversión</th><th>Ahorro mensual</th><th>Amortización</th></tr></thead>
+              <tbody>
+                <tr><td>1 enchufe (~15€) en consola</td><td>~1,50€</td><td>~10 meses</td></tr>
+                <tr><td>3 enchufes (~40€) en TV+consola+cargadores</td><td>~5€</td><td>~8 meses</td></tr>
+                <tr><td>Kit 03 completo (~59€)</td><td>~10–18€</td><td>~3–6 meses</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="tarifa">Truco con tarifas de discriminación horaria</h2>
+          <p>Si tienes tarifa PVPC con discriminación horaria (o tarifa de dos periodos), el kWh en el tramo nocturno (normalmente 00:00–08:00) cuesta casi la mitad que en el tramo diurno.</p>
+          <p>Con enchufes inteligentes puedes programar el lavavajillas, la lavadora o el aire acondicionado para que arranquen automáticamente a las 00:01, ahorrando un 40–50% en esas cargas. <strong>Sin hacer nada</strong>, solo configurándolo una vez.</p>
+
+          <h2 id="modelos">Mejores enchufes con medición en Amazon</h2>
+          <div class="product-list">
+            <div class="product-card">
+              <div class="product-header"><div class="product-rank">1</div><div><div class="product-name">TP-Link Tapo P115 (con medición)</div><div class="product-protocol">Wi-Fi 2.4GHz · Medición kWh · Sin hub</div></div></div>
+              <p class="product-desc">El más vendido en España. App excelente, historial de consumo claro, programación por horarios, compatible con Alexa y Google. La opción más completa por el precio.</p>
+              <div class="product-footer"><span class="product-price">~12–16€/ud</span><a href="https://www.amazon.es/s?k=TP-Link+Tapo+P115&tag=TUCODIGO-21" rel="nofollow noopener sponsored" target="_blank" class="product-btn">Ver en Amazon →</a></div>
+            </div>
+            <div class="product-card">
+              <div class="product-header"><div class="product-rank">2</div><div><div class="product-name">Meross MSS310 (Matter)</div><div class="product-protocol">Matter · Wi-Fi · Medición en tiempo real</div></div></div>
+              <p class="product-desc">Con Matter: funciona con Alexa, Google Home y Apple Home. Medición de consumo precisa. Ideal si tienes iPhone o un ecosistema mixto.</p>
+              <div class="product-footer"><span class="product-price">~14–18€/ud</span><a href="https://www.amazon.es/s?k=Meross+enchufe+Matter+consumo&tag=TUCODIGO-21" rel="nofollow noopener sponsored" target="_blank" class="product-btn">Ver en Amazon →</a></div>
+            </div>
+            <div class="product-card">
+              <div class="product-header"><div class="product-rank">3</div><div><div class="product-name">Gosund SP111 (pack de 4)</div><div class="product-protocol">Wi-Fi · Medición · Pack económico</div></div></div>
+              <p class="product-desc">Para quien quiere cubrir muchos aparatos sin gastar mucho. Pack de 4 unidades con medición de consumo. Compatible con Alexa y Google. App Tuya.</p>
+              <div class="product-footer"><span class="product-price">~35–45€ (pack 4)</span><a href="https://www.amazon.es/s?k=enchufe+inteligente+medicion+pack+4&tag=TUCODIGO-21" rel="nofollow noopener sponsored" target="_blank" class="product-btn">Ver en Amazon →</a></div>
+            </div>
+          </div>
+          <div class="affiliate-notice" style="margin-top:2rem"><strong>Aviso de afiliado:</strong> Los enlaces a Amazon son de afiliado. Comisión sin coste para ti.</div>
+        </article>
+        <aside class="guide-aside">
+          <div class="aside-kit">
+            <div class="aside-kit-label">Kit relacionado</div>
+            <h3 class="aside-kit-title">Kit 03 — Ahorro Energético</h3>
+            <p class="aside-kit-desc">Enchufes con medición seleccionados para pisos de alquiler. Calcula cuánto ahorras con nuestra calculadora.</p>
+            <a href="/kits/kit-03-ahorro-energetico" class="btn-primary" style="display:block;text-align:center;margin-top:1rem">Ver el kit completo →</a>
+          </div>
+          <div style="margin-top:1rem">
+            <a href="/#calculadora" class="btn-outline" style="display:block;text-align:center">Usar la calculadora →</a>
+          </div>
+          <div class="aside-guides" style="margin-top:1.5rem">
+            <div class="aside-guides-title">Más guías</div>
+            <a href="/guias/bombillas-inteligentes-e27" class="aside-guide-link">Bombillas E27 →</a>
+            <a href="/guias/alexa-vs-google-home-apple-home" class="aside-guide-link">Ecosistemas comparados →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</Layout>

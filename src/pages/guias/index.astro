@@ -1,0 +1,67 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import '../../styles/global.css';
+
+const guides = [
+  { slug:'bombillas-inteligentes-e27',         emoji:'💡', title:'Bombillas E27 inteligentes: la guía definitiva para inquilinos',                 time:'8 min',  tags:['Iluminación','E27','Matter'],    kit:1 },
+  { slug:'camaras-sin-cables-bateria',          emoji:'📷', title:'Cámaras sin cables: batería real vs. lo que anuncia el fabricante',             time:'10 min', tags:['Seguridad','Batería'],            kit:2 },
+  { slug:'alexa-vs-google-home-apple-home',     emoji:'🗣️', title:'Alexa vs Google Home vs Apple Home: cuál te atrapa menos al mudarte',         time:'12 min', tags:['Ecosistemas','Comparativa'],      kit:null },
+  { slug:'enchufes-inteligentes-ahorro',        emoji:'⚡', title:'Cuánto ahorras de verdad con enchufes inteligentes (datos reales)',            time:'7 min',  tags:['Ahorro','Standby','Factura'],     kit:3 },
+  { slug:'sensores-movimiento-donde-colocar',   emoji:'🔍', title:'Dónde colocar sensores de movimiento y dónde no (errores comunes)',            time:'6 min',  tags:['Instalación','Seguridad'],        kit:2 },
+];
+---
+<Layout
+  title="Guías de domótica para pisos de alquiler | Azoris"
+  description="Guías prácticas sobre bombillas inteligentes, cámaras sin cables, enchufes y ahorro energético. Todo pensado para inquilinos en España."
+>
+  <Nav />
+  <div class="page-hero">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><span>Guías</span></div>
+      <h1 style="font-size:clamp(2rem,4.5vw,3.5rem);font-weight:900;letter-spacing:-.05em;margin:1rem 0 .75rem;line-height:1.1">
+        Guías de domótica<br>para <span style="color:var(--acc)">inquilinos</span>
+      </h1>
+      <p style="font-size:1.05rem;color:var(--muted);max-width:560px;line-height:1.8">
+        Sin jerga técnica. Sin publicidad disfrazada de consejo. Solo información real para que tomes la mejor decisión antes de comprar.
+      </p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="guides-full-grid">
+        {guides.map((g, i) => (
+          <a href={`/guias/${g.slug}`} class="guide-full-card">
+            <div class="gfc-emoji">{g.emoji}</div>
+            <div class="gfc-body">
+              <h2 class="gfc-title">{g.title}</h2>
+              <div class="gfc-meta">
+                <span class="guide-time">{g.time}</span>
+                {g.tags.map(t => <span class="gfc-tag">{t}</span>)}
+                {g.kit && <span class="gfc-kit">Kit 0{g.kit}</span>}
+              </div>
+            </div>
+            <div class="gfc-arrow">→</div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Footer />
+</Layout>
+
+<style is:global>
+.guides-full-grid { display:flex;flex-direction:column;gap:1rem;margin-top:2rem; }
+.guide-full-card { background:var(--surface);border:1px solid var(--border2);border-radius:var(--r2);padding:1.75rem 2rem;display:flex;align-items:center;gap:1.5rem;transition:all .3s;cursor:pointer; }
+.guide-full-card:hover { border-color:var(--border);background:var(--surface2);transform:translateX(4px); }
+.gfc-emoji { font-size:2rem;flex-shrink:0; }
+.gfc-body { flex:1; }
+.gfc-title { font-size:1rem;font-weight:700;letter-spacing:-.015em;margin-bottom:.6rem;line-height:1.45; }
+.gfc-meta { display:flex;align-items:center;gap:.4rem;flex-wrap:wrap; }
+.gfc-tag { font-size:.65rem;padding:.15rem .45rem;border-radius:99px;border:1px solid var(--border2);color:var(--muted);font-weight:600; }
+.gfc-kit { font-size:.65rem;padding:.15rem .5rem;border-radius:99px;background:var(--acc-subtle);border:1px solid var(--border);color:var(--acc);font-weight:700; }
+.gfc-arrow { font-size:1.2rem;color:var(--muted);flex-shrink:0;transition:all .3s; }
+.guide-full-card:hover .gfc-arrow { color:var(--acc);transform:translateX(4px); }
+@media(max-width:600px){ .guide-full-card{flex-direction:column;align-items:flex-start;gap:1rem;} .gfc-arrow{display:none;} }
+</style>

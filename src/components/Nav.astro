@@ -1,0 +1,162 @@
+---
+const links = [
+  { href: '#kits',        label: 'Kits'        },
+  { href: '#quiz',        label: 'Selector'    },
+  { href: '#calculadora', label: 'Calculadora' },
+  { href: '/guias',       label: 'Guías'       },
+];
+---
+<nav class="nav" id="nav" aria-label="Navegación principal">
+  <a href="/" class="nav-logo" aria-label="Azoris — inicio">
+    <span class="dot" aria-hidden="true"></span>
+    Azoris
+  </a>
+
+  <ul class="nav-links">
+    {links.map(l => <li><a href={l.href}>{l.label}</a></li>)}
+  </ul>
+
+  <div class="nav-right">
+    <a href="/guias" class="nav-ghost">Leer guías</a>
+    <a href="/#quiz" class="nav-cta">Encontrar mi kit →</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Drawer móvil -->
+<div class="nav-mobile" id="nav-mobile" role="navigation" aria-label="Menú móvil">
+  <a href="/#kits"        onclick="closeMobileNav()">Kits</a>
+  <a href="/#quiz"        onclick="closeMobileNav()">Selector de kit</a>
+  <a href="/#calculadora" onclick="closeMobileNav()">Calculadora</a>
+  <a href="/guias"        onclick="closeMobileNav()">Guías</a>
+  <a href="/#checklist"   onclick="closeMobileNav()">Checklist gratis</a>
+  <a href="/#faq"         onclick="closeMobileNav()">FAQ</a>
+  <a class="nm-cta" href="/#quiz" onclick="closeMobileNav()">Encontrar mi kit →</a>
+</div>
+
+<style is:global>
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  padding: 0 2.5rem; height: 68px;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: background .4s, border-color .4s, backdrop-filter .4s;
+  border-bottom: 1px solid transparent;
+}
+.nav.solid {
+  background: rgba(6,16,31,.92);
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  border-bottom-color: var(--border);
+}
+.nav-logo {
+  display: flex; align-items: center; gap: .5rem;
+  font-size: 1.35rem; font-weight: 900; letter-spacing: -.035em; color: var(--txt);
+}
+.nav-logo .dot {
+  width: 8px; height: 8px; background: var(--acc); border-radius: 50%;
+  animation: pulse-logo 2.5s ease infinite;
+}
+@keyframes pulse-logo {
+  0%,100% { box-shadow: 0 0 0 0 var(--acc-glow); }
+  50%      { box-shadow: 0 0 0 6px transparent; }
+}
+.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+.nav-links a {
+  font-size: .875rem; font-weight: 500; color: var(--muted);
+  transition: color .25s; position: relative; padding-bottom: 2px;
+}
+.nav-links a::after {
+  content: ''; position: absolute; bottom: 0; left: 0;
+  width: 0; height: 1.5px; background: var(--acc);
+  transition: width .3s cubic-bezier(.25,.46,.45,.94); border-radius: 1px;
+}
+.nav-links a:hover { color: var(--txt); }
+.nav-links a:hover::after { width: 100%; }
+.nav-right { display: flex; align-items: center; gap: 1rem; }
+.nav-ghost {
+  font-size: .8rem; font-weight: 600; color: var(--muted);
+  padding: .45rem 1rem; border: 1px solid var(--border2); border-radius: 8px; transition: all .25s;
+}
+.nav-ghost:hover { color: var(--txt); border-color: var(--border); }
+.nav-cta {
+  font-size: .8rem; font-weight: 700; color: var(--bg); background: var(--acc);
+  padding: .5rem 1.25rem; border-radius: 9px; border: none;
+  transition: all .3s; letter-spacing: -.01em; display: inline-block;
+}
+.nav-cta:hover { background: #00deff; transform: translateY(-1px); box-shadow: 0 8px 24px var(--acc-glow); }
+
+/* Hamburger */
+.nav-burger {
+  display: none; flex-direction: column; gap: 5px; cursor: pointer;
+  padding: .4rem; border: none; background: none; border-radius: 6px;
+}
+.nav-burger span { display: block; width: 22px; height: 2px; background: var(--muted); border-radius: 2px; transition: all .3s; }
+.nav-burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); background: var(--acc); }
+.nav-burger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.nav-burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); background: var(--acc); }
+
+/* Mobile drawer */
+.nav-mobile {
+  display: none; position: fixed; top: 68px; left: 0; right: 0;
+  background: rgba(6,16,31,.97); backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px);
+  border-bottom: 1px solid var(--border); padding: 1.5rem; z-index: 190; flex-direction: column;
+}
+.nav-mobile.open { display: flex; }
+.nav-mobile a {
+  display: block; padding: .85rem 0; font-size: 1rem; font-weight: 600;
+  color: var(--muted); border-bottom: 1px solid var(--border2); transition: color .2s;
+}
+.nav-mobile a:last-child { border-bottom: none; }
+.nav-mobile a:hover { color: var(--acc); }
+.nav-mobile .nm-cta {
+  display: block; margin-top: 1rem; background: var(--acc); color: var(--bg);
+  text-align: center; padding: .85rem; border-radius: 10px; font-weight: 700; font-size: .95rem;
+}
+
+@media(max-width:768px) {
+  .nav { padding: 0 1.25rem; height: 60px; }
+  .nav-links, .nav-ghost { display: none; }
+  .nav-burger { display: flex; }
+  .nav-mobile { top: 60px; }
+  .nav-cta { font-size: .78rem; padding: .45rem 1rem; }
+}
+@media(max-width:480px) {
+  .nav { height: 56px; }
+  .nav-mobile { top: 56px; }
+  .nav-logo { font-size: 1.15rem; }
+}
+</style>
+
+<script is:inline>
+(function(){
+  window.addEventListener('scroll', function(){
+    document.getElementById('nav').classList.toggle('solid', window.scrollY > 60);
+  }, { passive: true });
+
+  var burger = document.getElementById('nav-burger');
+  var mobileNav = document.getElementById('nav-mobile');
+
+  window.closeMobileNav = function(){
+    burger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+  };
+
+  burger.addEventListener('click', function(){
+    var open = burger.classList.toggle('open');
+    mobileNav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+
+  document.addEventListener('click', function(e){
+    if (!burger.contains(e.target) && !mobileNav.contains(e.target)) closeMobileNav();
+  });
+
+  window.addEventListener('scroll', function(){
+    if (mobileNav.classList.contains('open')) closeMobileNav();
+  }, { passive: true });
+})();
+</script>

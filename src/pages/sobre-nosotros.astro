@@ -1,0 +1,77 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+<Layout title="Sobre Nosotros | Azoris" description="Conoce el proyecto Azoris: domótica accesible para pisos de alquiler en España sin obras ni permiso del casero.">
+  <Nav />
+  <div class="page-hero" style="padding:7rem 2rem 3rem">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><span>Sobre Nosotros</span></div>
+      <h1 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;letter-spacing:-.04em;margin:.75rem 0">El proyecto Azoris</h1>
+      <p class="sec-sub" style="max-width:600px">Domótica real para inquilinos reales. Sin obras. Sin permisos. Sin líos.</p>
+    </div>
+  </div>
+
+  <section style="padding:3rem 2rem 5rem">
+    <div class="container" style="max-width:800px">
+
+      <div class="about-card">
+        <div class="about-icon">🏠</div>
+        <div>
+          <h2>¿Por qué existe Azoris?</h2>
+          <p>Vivir de alquiler en España significa aceptar limitaciones. No puedes pintar, no puedes poner agujeros, y mucho menos instalar la domótica que has visto en YouTube. Pero eso cambió.</p>
+          <p>La nueva generación de dispositivos Matter funciona sin hub, sin obras y sin configuración complicada. Se enganchan, se configuran en 2 minutos y se retiran sin dejar rastro. Azoris nació para hacer este conocimiento accesible.</p>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="about-icon">🎯</div>
+        <div>
+          <h2>Nuestra misión</h2>
+          <p>Ayudamos a inquilinos en España a hacer su piso más cómodo, seguro y eficiente con una inversión realista (desde 30€) y cero riesgo de perder la fianza.</p>
+          <p>No vendemos productos. Recomendamos kits probados con honestidad, y cuando compras a través de nuestros enlaces de Amazon ganamos una pequeña comisión que nos permite seguir creando contenido.</p>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="about-icon">🔬</div>
+        <div>
+          <h2>Cómo evaluamos los productos</h2>
+          <p>Cada kit que recomendamos cumple tres criterios:</p>
+          <ul class="about-list">
+            <li><strong>Sin instalación permanente:</strong> nada de cables, cajas de mecanismos ni tornillos en paredes.</li>
+            <li><strong>Compatible con Matter:</strong> el estándar abierto que garantiza compatibilidad a largo plazo.</li>
+            <li><strong>Precio honesto:</strong> calculamos el retorno real antes de recomendarlo (especialmente enchufes y bombillas).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="about-icon">📬</div>
+        <div>
+          <h2>Contacto</h2>
+          <p>¿Tienes una pregunta sobre un producto, quieres sugerir un kit o simplemente quieres contarnos tu experiencia? Escríbenos:</p>
+          <a href="mailto:hola@azoris.eu" class="btn-primary" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+            hola@azoris.eu
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <Footer />
+</Layout>
+
+<style is:global>
+.about-card{display:flex;gap:1.5rem;background:var(--bg2);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:2rem;margin-bottom:1.5rem}
+.about-icon{font-size:2rem;flex-shrink:0;width:3rem;text-align:center;margin-top:.2rem}
+.about-card h2{font-size:1.2rem;font-weight:700;margin:0 0 .75rem;letter-spacing:-.03em}
+.about-card p{color:var(--muted2);line-height:1.7;margin:0 0 .75rem;font-size:.95rem}
+.about-card p:last-child{margin:0}
+.about-list{color:var(--muted2);line-height:1.7;padding-left:1.5rem;margin:0}
+.about-list li{margin-bottom:.5rem;font-size:.95rem}
+@media(max-width:480px){.about-card{flex-direction:column;gap:1rem}.about-icon{width:auto;text-align:left}}
+</style>

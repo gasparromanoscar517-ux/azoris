@@ -1,0 +1,25 @@
+# Build output
+dist/
+.output/
+
+# Node
+node_modules/
+
+# Astro
+.astro/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+.idea/
+
+.vercel
+.env*

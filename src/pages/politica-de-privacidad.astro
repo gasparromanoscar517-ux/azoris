@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+<Layout title="Política de Privacidad | Azoris" description="Política de privacidad de azoris.eu conforme al RGPD y la LOPDGDD." noIndex={true}>
+  <Nav />
+  <div class="page-hero" style="padding:7rem 2rem 3rem">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><span>Política de Privacidad</span></div>
+      <h1 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;letter-spacing:-.04em;margin:.75rem 0">Política de Privacidad</h1>
+      <p style="font-size:.85rem;color:var(--muted)">Última actualización: junio 2026</p>
+    </div>
+  </div>
+  <section style="padding:3rem 2rem 5rem">
+    <div class="container legal-content">
+      <h2>1. Responsable del tratamiento</h2>
+      <ul><li><strong>Responsable:</strong> [TU NOMBRE]</li><li><strong>NIF:</strong> [TU NIF]</li><li><strong>Correo:</strong> hola@azoris.eu</li></ul>
+
+      <h2>2. Datos que recogemos y finalidad</h2>
+      <p><strong>a) Newsletter y checklist gratuito:</strong> Cuando te suscribes proporcionas tu correo electrónico. Lo usamos exclusivamente para enviarte el recurso gratuito solicitado y la newsletter de Azoris. No cedemos estos datos a terceros.</p>
+      <p><strong>b) Cookies analíticas (Google Analytics 4):</strong> Usamos GA4 para conocer el comportamiento de navegación de forma agregada y anónima. Los datos se tratan por Google LLC conforme a su política de privacidad. Puedes desactivarlas en el banner de cookies.</p>
+      <p><strong>c) Cookies de afiliado (Amazon):</strong> Los enlaces de afiliado a Amazon pueden establecer cookies de seguimiento en tu dispositivo para atribuir las ventas. Esto es gestionado por Amazon y está sujeto a su política de privacidad.</p>
+
+      <h2>3. Base jurídica del tratamiento</h2>
+      <ul><li>Newsletter: <strong>Consentimiento expreso</strong> (art. 6.1.a RGPD).</li><li>Cookies analíticas: <strong>Consentimiento</strong> obtenido mediante el banner de cookies.</li><li>Cookies de afiliado: <strong>Interés legítimo</strong> en la monetización del sitio y consentimiento mediante aceptación del banner.</li></ul>
+
+      <h2>4. Conservación de datos</h2>
+      <p>Los datos de newsletter se conservan mientras mantengas la suscripción activa. Puedes cancelarla en cualquier momento haciendo clic en el enlace "Darse de baja" de cualquier correo que recibas.</p>
+
+      <h2>5. Derechos del interesado</h2>
+      <p>Tienes derecho a acceder, rectificar, suprimir, limitar y oponerte al tratamiento de tus datos. Para ejercerlos escribe a <strong>hola@azoris.eu</strong> con el asunto "Derechos RGPD" incluyendo copia de tu DNI. Puedes presentar reclamación ante la Agencia Española de Protección de Datos (aepd.es).</p>
+
+      <h2>6. Transferencias internacionales</h2>
+      <p>Google Analytics 4 transfiere datos a Estados Unidos. Google LLC está adherida al Data Privacy Framework UE-EE.UU., que ofrece un nivel de protección adecuado según la Comisión Europea.</p>
+    </div>
+  </section>
+  <Footer />
+</Layout>

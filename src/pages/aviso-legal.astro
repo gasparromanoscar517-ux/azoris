@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+<Layout title="Aviso Legal | Azoris" description="Información legal del sitio web azoris.eu conforme a la Ley 34/2002 (LSSI-CE)." noIndex={true}>
+  <Nav />
+  <div class="page-hero" style="padding:7rem 2rem 3rem">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><span>Aviso Legal</span></div>
+      <h1 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;letter-spacing:-.04em;margin:.75rem 0">Aviso Legal</h1>
+      <p style="font-size:.85rem;color:var(--muted)">Última actualización: junio 2026</p>
+    </div>
+  </div>
+  <section style="padding:3rem 2rem 5rem">
+    <div class="container legal-content">
+      <h2>1. Datos identificativos del titular</h2>
+      <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSI-CE), se informa:</p>
+      <ul><li><strong>Titular:</strong> [TU NOMBRE COMPLETO]</li><li><strong>NIF:</strong> [TU NIF]</li><li><strong>Domicilio:</strong> [TU DIRECCIÓN COMPLETA], España</li><li><strong>Correo electrónico:</strong> hola@azoris.eu</li><li><strong>Sitio web:</strong> https://azoris.eu</li></ul>
+
+      <h2>2. Objeto y ámbito de aplicación</h2>
+      <p>El presente Aviso Legal regula el acceso y uso del sitio web <strong>azoris.eu</strong>, titularidad del responsable indicado. El acceso al sitio implica la aceptación plena de las condiciones aquí establecidas.</p>
+
+      <h2>3. Propiedad intelectual e industrial</h2>
+      <p>Todos los contenidos del sitio web (textos, imágenes, logotipos, diseño gráfico, código fuente) son propiedad del titular o de terceros que han autorizado su uso. Queda expresamente prohibida su reproducción, distribución o comunicación pública sin autorización escrita.</p>
+
+      <h2>4. Programa de afiliados de Amazon</h2>
+      <p>azoris.eu participa en el Programa de Afiliados de Amazon EU, un programa de publicidad para afiliados diseñado para ofrecer a los sitios web un medio para obtener comisiones publicitarias mediante la creación de enlaces a <strong>amazon.es</strong>. En calidad de Asociado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+      <p>Los precios y la disponibilidad de los productos son exactos en la fecha de publicación y están sujetos a cambios. El precio aplicable en la compra será el que figure en el sitio de Amazon en el momento de la compra.</p>
+
+      <h2>5. Exclusión de responsabilidad</h2>
+      <p>azoris.eu no garantiza la disponibilidad ni la continuidad del sitio web. Los contenidos informativos del sitio se proporcionan con fines exclusivamente informativos; el titular no se responsabiliza de los daños derivados de decisiones de compra basadas en la información publicada.</p>
+
+      <h2>6. Legislación aplicable y jurisdicción</h2>
+      <p>Las presentes condiciones se rigen por la legislación española. Para la resolución de cualquier controversia derivada del acceso o uso del sitio, las partes se someten a los juzgados y tribunales del domicilio del titular, salvo que la normativa aplicable establezca un fuero imperativo distinto.</p>
+    </div>
+  </section>
+  <Footer />
+</Layout>

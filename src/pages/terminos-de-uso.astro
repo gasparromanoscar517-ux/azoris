@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+<Layout title="Términos de Uso | Azoris" description="Términos y condiciones de uso del sitio web azoris.eu." noIndex={true}>
+  <Nav />
+  <div class="page-hero" style="padding:7rem 2rem 3rem">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><span>Términos de Uso</span></div>
+      <h1 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;letter-spacing:-.04em;margin:.75rem 0">Términos de Uso</h1>
+      <p style="font-size:.85rem;color:var(--muted)">Última actualización: junio 2026</p>
+    </div>
+  </div>
+  <section style="padding:3rem 2rem 5rem">
+    <div class="container legal-content">
+      <h2>1. Aceptación</h2>
+      <p>El acceso y uso del sitio web azoris.eu implica la aceptación plena de los presentes términos. Si no estás de acuerdo, por favor abandona el sitio.</p>
+      <h2>2. Uso permitido</h2>
+      <p>azoris.eu es un sitio informativo de recomendaciones de productos de domótica para particulares. Está permitido: navegar el sitio, compartir enlaces, descargar los recursos gratuitos ofrecidos. Está prohibido: usar el sitio para fines comerciales no autorizados, scraping masivo de contenido, o cualquier actividad que perjudique el funcionamiento del sitio.</p>
+      <h2>3. Transparencia de afiliados</h2>
+      <p>azoris.eu participa en el Programa de Afiliados de Amazon. Esto significa que si haces clic en un enlace de producto y realizas una compra, podemos recibir una comisión de Amazon sin coste adicional para ti. Esta relación comercial no influye en nuestras recomendaciones editoriales: solo recomendamos productos que genuinamente consideramos adecuados para pisos de alquiler.</p>
+      <h2>4. Exactitud de la información</h2>
+      <p>Los precios, disponibilidad y características de los productos se basan en la información disponible en el momento de la publicación. Los precios en Amazon varían constantemente. Siempre verifica el precio actual en Amazon antes de realizar cualquier compra.</p>
+      <h2>5. Limitación de responsabilidad</h2>
+      <p>azoris.eu no es responsable de los daños derivados del uso de los productos recomendados ni de las decisiones de instalación tomadas por el usuario. Las guías de instalación son orientativas. Para instalaciones eléctricas que requieran obras, consulta siempre a un profesional.</p>
+      <h2>6. Modificaciones</h2>
+      <p>Nos reservamos el derecho a modificar estos términos en cualquier momento. La versión vigente es siempre la publicada en esta página.</p>
+    </div>
+  </section>
+  <Footer />
+</Layout>

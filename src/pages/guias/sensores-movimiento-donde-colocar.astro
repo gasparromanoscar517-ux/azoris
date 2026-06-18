@@ -1,0 +1,93 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import '../../styles/global.css';
+---
+<Layout title="Dónde colocar sensores de movimiento y apertura en tu piso | Azoris" description="Los errores más comunes al colocar sensores de movimiento y apertura en pisos de alquiler. Guía con ubicaciones óptimas sin taladrar.">
+  <Nav />
+  <div class="page-hero">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/guias">Guías</a><span>/</span><span>Sensores de movimiento</span></div>
+      <div class="badge">6 min de lectura · Instalación</div>
+      <h1 style="font-size:clamp(1.8rem,4vw,3rem);font-weight:900;letter-spacing:-.05em;margin:1rem 0;line-height:1.15">Dónde colocar sensores de movimiento<br>y <span style="color:var(--pur)">dónde no</span> (errores comunes)</h1>
+      <p style="font-size:1rem;color:var(--muted);max-width:580px;line-height:1.8">Los errores más habituales que hacen que los sensores disparen falsas alarmas o no detecten lo que deberían. Y cómo colocarlos correctamente sin taladrar.</p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="guide-layout">
+        <article class="guide-article">
+          <div class="guide-toc">
+            <div class="toc-title">En esta guía</div>
+            <ul class="toc-links">
+              <li><a href="#tipos">Tipos de sensores</a></li>
+              <li><a href="#donde-si">Dónde colocarlos</a></li>
+              <li><a href="#donde-no">Dónde NO colocarlos</a></li>
+              <li><a href="#instalacion">Instalación sin taladrar</a></li>
+              <li><a href="#configuracion">Configuración de alertas</a></li>
+            </ul>
+          </div>
+          <h2 id="tipos">Tipos de sensores: movimiento vs apertura</h2>
+          <p><strong>Sensores PIR de movimiento:</strong> detectan cambios de temperatura infrarroja causados por personas o animales en movimiento. Tienen un ángulo de detección (normalmente 90–120°) y un alcance (3–8 metros). Perfectos para habitaciones y pasillos.</p>
+          <p><strong>Sensores de apertura (magnetométricos):</strong> dos piezas que van pegadas, una en la puerta/ventana y otra en el marco. Cuando se separan (la puerta se abre), disparan la alerta. Simples, fiables y de batería muy duradera (1–2 años).</p>
+
+          <h2 id="donde-si">Dónde SÍ colocar los sensores</h2>
+          <ul class="guide-ul">
+            <li><strong>Sensor de movimiento — esquina del pasillo:</strong> El pasillo es el cuello de botella de cualquier piso. Una persona que entre tiene que pasar por él. Colócalo en una esquina alta (2–2,5m) apuntando a la dirección de tráfico.</li>
+            <li><strong>Sensor de movimiento — salón principal:</strong> En la esquina opuesta a la entrada, a 2m de altura, apuntando hacia la puerta. Cubre toda la estancia.</li>
+            <li><strong>Sensor de apertura — puerta principal:</strong> La pieza más obvia. En la puerta de entrada del piso. Alerta inmediata si alguien abre mientras no estás.</li>
+            <li><strong>Sensor de apertura — ventanas accesibles:</strong> Ventanas del bajo o del primero, o cualquier ventana cerca de una bajada. Las menos evidentes son a veces las más importantes.</li>
+            <li><strong>Sensor de apertura — puerta del trastero:</strong> Si tienes trastero en el edificio, es el sitio más olvidado y más vulnerable.</li>
+          </ul>
+
+          <h2 id="donde-no">Dónde NO colocar los sensores (y por qué)</h2>
+          <ul class="guide-ul">
+            <li><strong>Frente a una ventana soleada:</strong> El sol calienta la pared/suelo y el sensor PIR puede interpretar ese cambio de temperatura como movimiento. Apunta siempre en dirección perpendicular a las ventanas.</li>
+            <li><strong>Junto al aire acondicionado o radiador:</strong> Los cambios bruscos de temperatura causan falsas alarmas constantes.</li>
+            <li><strong>En zonas con mascotas si no tienes sensor pet-immune:</strong> Un gato o perro activará el sensor de movimiento continuamente. Busca sensores con opción "inmune a mascotas" o ponlos a más de 60cm del suelo.</li>
+            <li><strong>En habitaciones con poco paso:</strong> No tiene sentido poner un sensor de movimiento en el baño o en un trastero cerrado. Mejor un sensor de apertura en la puerta.</li>
+          </ul>
+
+          <h2 id="instalacion">Instalación sin taladrar</h2>
+          <p>Para pisos de alquiler, el método correcto es siempre adhesivo removible:</p>
+          <ul class="guide-ul">
+            <li>Limpia bien la superficie antes de pegar (alcohol isopropílico es ideal).</li>
+            <li>Usa la cinta adhesiva 3M que incluye el sensor, o compra cinta 3M Command si la original no es suficiente.</li>
+            <li>Evita pegar directamente sobre papel pintado o pintura en mal estado. Si la pintura se desprende, la cinta también.</li>
+            <li>Para quitar el sensor: tira lentamente de la lengüeta de la cinta en dirección paralela a la pared (no perpendicular). Así no arranca la pintura.</li>
+          </ul>
+          <div class="guide-callout">
+            <div class="callout-icon">💡</div>
+            <div><strong>Truco:</strong> Antes de pegar definitivamente, prueba el sensor con Blu-Tack durante unos días para confirmar la posición correcta. Cuando estés seguro de la ubicación, pon la cinta 3M definitiva.</div>
+          </div>
+
+          <h2 id="configuracion">Configuración de alertas sin volverse loco</h2>
+          <p>El mayor error es activar todas las alertas al máximo desde el principio. Resultado: el móvil suena cada 5 minutos y acabas desactivando todo.</p>
+          <p>El enfoque correcto:</p>
+          <ul class="guide-ul">
+            <li><strong>Empieza solo con alertas de apertura</strong> (puertas/ventanas). Son precisas y raramente dan falsos positivos.</li>
+            <li><strong>Añade el sensor de movimiento una semana después</strong>, cuando ya conoces los patrones de tu piso.</li>
+            <li><strong>Configura una zona horaria de "modo fuera"</strong>: las alertas solo se activan cuando no estás en casa (detectado por geolocalización del móvil).</li>
+            <li><strong>Ajusta la sensibilidad al mínimo necesario</strong>. La mayoría de apps permiten regular el umbral de detección.</li>
+          </ul>
+          <div class="affiliate-notice" style="margin-top:2rem"><strong>Aviso de afiliado:</strong> Los enlaces a Amazon son de afiliado. Comisión sin coste para ti.</div>
+        </article>
+        <aside class="guide-aside">
+          <div class="aside-kit">
+            <div class="aside-kit-label">Kit relacionado</div>
+            <h3 class="aside-kit-title">Kit 02 — Seguridad Básica</h3>
+            <p class="aside-kit-desc">Sensores de apertura + cámara sin cables. Todo seleccionado y listo para instalar sin taladrar.</p>
+            <a href="/kits/kit-02-seguridad-basica" class="btn-primary" style="display:block;text-align:center;margin-top:1rem">Ver el kit →</a>
+          </div>
+          <div class="aside-guides" style="margin-top:1.5rem">
+            <div class="aside-guides-title">Más guías</div>
+            <a href="/guias/camaras-sin-cables-bateria" class="aside-guide-link">Cámaras sin cables →</a>
+            <a href="/guias/alexa-vs-google-home-apple-home" class="aside-guide-link">Ecosistemas →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</Layout>

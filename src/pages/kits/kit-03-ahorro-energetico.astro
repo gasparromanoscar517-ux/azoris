@@ -1,0 +1,81 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import '../../styles/global.css';
+---
+<Layout
+  title="Kit 03 — Ahorro Energético para pisos de alquiler | Azoris"
+  description="Enchufes inteligentes con medición de consumo real. Reduce el standby hasta un 85% y ahorra en la factura de la luz. Desde 59€ en Amazon España."
+>
+  <Nav />
+  <div class="page-hero">
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/#kits">Kits</a><span>/</span><span>Kit 03 — Ahorro</span></div>
+      <div class="badge" style="background:rgba(0,212,160,.1);border-color:rgba(0,212,160,.3);color:var(--grn)">Kit 03</div>
+      <h1 style="font-size:clamp(2rem,4.5vw,3.5rem);font-weight:900;letter-spacing:-.05em;margin:1rem 0;line-height:1.1">
+        Ahorro <span style="color:var(--grn)">Energético</span><br>datos reales, euros reales
+      </h1>
+      <p style="font-size:1.05rem;color:var(--muted);max-width:560px;line-height:1.8;margin-bottom:2rem">
+        Enchufes inteligentes con medición de consumo en tiempo real. Automatiza el apagado de los aparatos en standby y recupera hasta 38€ al mes en tu factura.
+      </p>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem">
+        <a href="https://www.amazon.es/s?k=enchufe+inteligente+medicion+consumo+Matter&tag=TUCODIGO-21" rel="nofollow noopener sponsored" target="_blank" class="btn-primary">Ver en Amazon.es →</a>
+        <a href="/guias/enchufes-inteligentes-ahorro" class="btn-outline">Leer la guía de ahorro</a>
+      </div>
+      <div class="affiliate-notice"><strong>Aviso de afiliado:</strong> Los enlaces a Amazon son de afiliado. Si compras a través de ellos recibimos una pequeña comisión sin coste para ti.</div>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="kit-detail-grid">
+        <div class="kit-block">
+          <h2 class="kit-block-title">Qué incluye el kit</h2>
+          <div class="device-list">
+            <div class="device-item"><div class="device-icon">🔌</div><div><div class="device-name">Enchufes inteligentes con medición de consumo</div><div class="device-desc">Miden en tiempo real cuántos vatios y kWh consume cada aparato. Te dicen cuánto está costando en euros. Programables por horario.</div><div class="device-price">~12–20€/ud · <a href="https://www.amazon.es/s?k=enchufe+inteligente+consumo+kWh&tag=TUCODIGO-21" rel="nofollow noopener sponsored" target="_blank">Ver en Amazon →</a></div></div></div>
+            <div class="device-item"><div class="device-icon">🔋</div><div><div class="device-name">Regletas inteligentes con medición</div><div class="device-desc">Para conectar varios aparatos a la vez (TV + consola + cargadores). Cada toma independiente con su propio medidor.</div><div class="device-price">~25–40€ · <a href="https://www.amazon.es/s?k=regleta+inteligente+medicion+consumo&tag=TUCODIGO-21" rel="nofollow noopener sponsored" target="_blank">Ver en Amazon →</a></div></div></div>
+          </div>
+        </div>
+        <div class="kit-block">
+          <h2 class="kit-block-title">Por qué merece la pena</h2>
+          <ul class="kit-reasons">
+            <li><span class="reason-icon">✓</span><div><strong>Ves el coste en tiempo real</strong> — La app te dice cuánto gasta tu TV en standby: normalmente 5–15W durante 20 horas al día.</div></li>
+            <li><span class="reason-icon">✓</span><div><strong>Corte automático fuera de horario</strong> — Programa el apagado total entre las 00:00 y las 07:00. El aparato no consume nada mientras duermes.</div></li>
+            <li><span class="reason-icon">✓</span><div><strong>Compatible con tarifa discriminación horaria</strong> — Mueve los electrodomésticos al tramo barato (00:00–08:00) automáticamente.</div></li>
+            <li><span class="reason-icon">✓</span><div><strong>Sin obras</strong> — Simplemente enchufas el adaptador en el enchufe de pared. Sin electricista, sin modificar nada.</div></li>
+            <li><span class="reason-icon">✓</span><div><strong>ROI en meses</strong> — Un enchufe de 15€ se amortiza en 2–4 meses si lo usas en aparatos que están siempre conectados.</div></li>
+          </ul>
+        </div>
+        <div class="kit-block" style="grid-column:1/-1">
+          <h2 class="kit-block-title">Cálculo de ahorro real (ejemplo)</h2>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;margin-top:.5rem">
+            <div style="background:var(--acc-subtle);border:1px solid var(--border);border-radius:12px;padding:1.25rem;text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--acc)">8W</div><div style="font-size:.75rem;color:var(--muted);margin-top:.3rem">Consumo standby típico por aparato</div></div>
+            <div style="background:var(--acc-subtle);border:1px solid var(--border);border-radius:12px;padding:1.25rem;text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--acc)">8 ud</div><div style="font-size:.75rem;color:var(--muted);margin-top:.3rem">Aparatos en standby en un piso medio</div></div>
+            <div style="background:var(--acc-subtle);border:1px solid var(--border);border-radius:12px;padding:1.25rem;text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--acc)">18h</div><div style="font-size:.75rem;color:var(--muted);margin-top:.3rem">Horas al día que no los usas activamente</div></div>
+            <div style="background:rgba(0,212,160,.08);border:1px solid rgba(0,212,160,.25);border-radius:12px;padding:1.25rem;text-align:center"><div style="font-size:1.4rem;font-weight:900;color:var(--grn)">~18€</div><div style="font-size:.75rem;color:var(--muted);margin-top:.3rem">Ahorro mensual estimado (0,18€/kWh)</div></div>
+          </div>
+          <p style="font-size:.8rem;color:var(--muted);margin-top:1rem">Calcula tu ahorro exacto con nuestra <a href="/#calculadora" style="color:var(--acc)">calculadora interactiva →</a></p>
+        </div>
+        <div class="kit-block">
+          <h2 class="kit-block-title">Compatibilidad</h2>
+          <div class="compat-grid">
+            <div class="compat-item"><div class="compat-icon" style="background:rgba(52,152,219,.1);border-color:rgba(52,152,219,.3)">🔵</div><div class="compat-name">Alexa</div><div class="compat-status ok">Compatible</div></div>
+            <div class="compat-item"><div class="compat-icon" style="background:rgba(234,67,53,.1);border-color:rgba(234,67,53,.3)">🔴</div><div class="compat-name">Google Home</div><div class="compat-status ok">Compatible</div></div>
+            <div class="compat-item"><div class="compat-icon" style="background:rgba(0,212,160,.1);border-color:rgba(0,212,160,.3)">📊</div><div class="compat-name">Medición kWh</div><div class="compat-status ok">En tiempo real</div></div>
+            <div class="compat-item"><div class="compat-icon" style="background:rgba(0,194,224,.1);border-color:var(--border)">⏰</div><div class="compat-name">Programación</div><div class="compat-status ok">Por horario</div></div>
+          </div>
+        </div>
+        <div class="kit-block">
+          <h2 class="kit-block-title">Precio estimado del kit</h2>
+          <div class="price-breakdown">
+            <div class="pb-row"><span>3× Enchufes con medición</span><span>~45€</span></div>
+            <div class="pb-row"><span>1× Regleta inteligente (TV/consola)</span><span>~30€</span></div>
+            <div class="pb-row total"><span>Total estimado</span><span>desde 59€</span></div>
+          </div>
+          <a href="https://www.amazon.es/s?k=enchufe+inteligente+medicion+consumo&tag=TUCODIGO-21" rel="nofollow noopener sponsored" target="_blank" class="btn-primary" style="margin-top:1.5rem;display:inline-flex">Ver productos en Amazon →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</Layout>
