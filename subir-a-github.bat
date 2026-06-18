@@ -1,44 +1,31 @@
 @echo off
 echo.
 echo ==========================================
-echo   AZORIS — Subir a GitHub
+echo   AZORIS - Subir a GitHub (push seguro)
 echo ==========================================
 echo.
 
-:: Ir a la carpeta del proyecto (misma carpeta que este .bat)
+:: Ir SIEMPRE a la carpeta de este .bat (la del proyecto azoris)
 cd /d "%~dp0"
 
-echo [1/5] Instalando dependencias npm...
-call npm install
-if errorlevel 1 (
-    echo ERROR: npm no encontrado. Instala Node.js desde https://nodejs.org
+:: Seguridad: solo subir si ESTA carpeta es un repo git.
+:: (Evita el error anterior de inicializar git en la carpeta de usuario.)
+if not exist ".git" (
+    echo ERROR: aqui no hay repositorio git.
+    echo Esta carpeta deberia ser:  %~dp0
+    echo Si falta el repo, avisa antes de tocar nada.
     pause
     exit /b 1
 )
 
+echo Subiendo la rama main a GitHub...
 echo.
-echo [2/5] Inicializando repositorio git...
-git init
-git config user.email "gasparromanoscar517@gmail.com"
-git config user.name "Oscar Gaspar"
-git branch -M main
-
+echo  ^>^> Si aparece una ventana "Sign in to GitHub", inicia sesion.
 echo.
-echo [3/5] Añadiendo todos los archivos...
-git add .
-
-echo.
-echo [4/5] Haciendo commit inicial...
-git commit -m "feat: initial commit — Azoris smart home website"
-
-echo.
-echo [5/5] Subiendo a GitHub...
-git remote add origin https://github.com/gasparromanoscar517-ux/azoris.git
 git push -u origin main
 
 echo.
 echo ==========================================
-echo   LISTO. Abre vercel.com para desplegar.
+echo   Si arriba NO hay errores, ya esta subido.
 echo ==========================================
-echo.
 pause
